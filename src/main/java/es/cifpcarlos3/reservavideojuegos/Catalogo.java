@@ -6,7 +6,12 @@ import java.util.List;
 public class Catalogo {
     private List<Videojuego> videojuegos;
 
-    public List<Videojuego> buscarVideojuego(String nombre) {
+    public List<Videojuego> buscarVideojuegoNombre(String nombre) {
+        List<Videojuego> catalogo=new ArrayList<>();
+        //logica
+        return catalogo;
+    }
+    public List<Videojuego> buscarVideojuegoGenero(String genero){
         List<Videojuego> catalogo=new ArrayList<>();
         //logica
         return catalogo;
