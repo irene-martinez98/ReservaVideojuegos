@@ -16,4 +16,9 @@ public class Catalogo {
         //logica
         return catalogo;
     }
+    public List<Videojuego> filtrarplataforma(Plataforma plataforma){
+        List<Videojuego> catalogo=new ArrayList<>();
+        //logica
+        return catalogo;
+    }
 }
